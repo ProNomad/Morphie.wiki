@@ -1,5 +1,7 @@
 # Welcome to the Morphie wiki!
 
+![alien_crab](http://i792.photobucket.com/albums/yy210/Ryan_Crierie/alien_crab.jpg)
+
 * [ReadMe](ReadMe)
 * [Protokolle](Protokolle)
 
