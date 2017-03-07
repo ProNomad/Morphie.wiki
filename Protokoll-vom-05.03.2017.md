@@ -25,5 +25,19 @@ Wie intelligent ist Morphie?
 
 Wie sehen die Tiere aus? _Haruka ist dran!_
 
-**Abtimmung Planettypen + Gebäudetypen**
-Geländetyp Felsig + Waldig (Planettypen.pdf - Bild 2+3)- Gebäudetyp Ancient Tech (Gebäude.pdf - Bild 1)Abstimmung Würmer- Gewählt wurde Würchmen 4 (Bild 2 Vieh 2)Abstimmung Startgebiet- Wildnis (Ebene/Wald + evtl. Kleinere Häuser)AufgabenHaruka: Charakter modellierbar zeichnenBitron: Startgebiete ausarbeitenNox: GebäudeAlresu: StoryAlquesh: Blender (speziell riggen)Dextex: Blender Marv: Zeichnen (Flora / Architektur)
+**Abtimmung Planettypen + Gebäudetypen** _Geländetyp Felsig + Waldig (Planettypen.pdf - Bild 2+3) Gebäudetyp Ancient Tech (Gebäude.pdf - Bild 1)_
+
+**Abstimmung Würmer** _Gewählt wurde Würchmen 4 (Bild 2 Vieh 2)_
+
+**Abstimmung Startgebiet** _Wildnis (Ebene/Wald + evtl. Kleinere Häuser)_
+
+***
+
+## Aufgaben
+* Haruka: Charakter modellierbar zeichnen
+* Bitron: Startgebiete ausarbeiten
+* Nox: Gebäude
+* Alresu: Story
+* Alquesh: Blender (speziell riggen)
+* Dextex: Blender
+* Marv: Zeichnen (Flora / Architektur)
