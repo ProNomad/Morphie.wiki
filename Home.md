@@ -6,6 +6,5 @@
 * [Protokolle](Protokolle)
 * [Git-Tutorial](Git-Tutorial)
 
-***
 ## Interessante Links
 [Mögliche Waffen des Morphs](http://wh40k-de.lexicanum.com/wiki/Kategorie:Waffen_(Tyraniden))
