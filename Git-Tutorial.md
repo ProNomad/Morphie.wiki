@@ -9,5 +9,10 @@ Dies soll zur Einführung dienen und soll eine gute Zusammenarbeit untereinander
 > Los geht's!
 
 ***
+Schritt 1
 
 ![schritt01](https://picload.org/image/rllpadwl/schritt01.jpg)
+
+Schritt 2
+
+![schritt02](https://picload.org/image/rllpaacr/schritt02.jpg)
