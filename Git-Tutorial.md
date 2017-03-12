@@ -9,17 +9,28 @@ Dies soll zur Einführung dienen und soll eine gute Zusammenarbeit untereinander
 
 > Los geht's!
 
-***
-**Schritt 1** - Öffnet über das "Plus" das Clone-Menü.
+# Einleitung
+**Schritt 1** - Öffne über das "Plus" das Clone-Menü.
 
 ![schritt01](https://picload.org/image/rllpadwl/schritt01.jpg)
 
-**Schritt 2** - Wenn ihr erfolgreich euren Account mit ProNomad verknüpft habt, dann müsstet ihr "Morphie" zu Auswahl haben. Bestätige deine Auswahl mit dem "Clone Morphie"-Button.
+**Schritt 2** - Wenn du erfolgreich deinen Account mit ProNomad verknüpft hast, dann müsstest du "Morphie" zu Auswahl haben. Bestätige deine Auswahl mit dem "Clone Morphie"-Button.
 
 ![schritt02](https://picload.org/image/rllpaacr/schritt02.jpg)
 
-**Schritt 3** - Wenn ihr alles richtig gemacht habt müsstet ihr folgende Übersicht haben:
+**Schritt 3** - Wenn du alles richtig gemacht hast müsstest du folgende Übersicht haben:
 
 ![schritt03](https://picload.org/image/rllpcwpr/schritt03.jpg)
 Wie sehen auf dem Bild links unsere Projektübersicht, in der Mitte die letzten Commits und rechts eine Art Datei-Browser der die Dateien des ausgewählten Commits anzeigt. Oben im Interface haben wir eine Hierarchie (Zeitstrahl) aller Commits.
 
+## Branches
+**In unserem Projekt arbeitet wir mit verschiedenen Arbeitszweigen:**
+* **Master** - Wird zur Veröffentlichung von Software benutzt oder für Demo-Versionen.
+* **Development** - Dort wird die aktuellste Version gespeichert.
+* **Dein Branch** - Ist bei der Erstellung immer eine Kopie von Development und wird nach erfolgreicher Arbeit gelöscht.
+
+**Hierarchie:** Master --> Development --> dein Branch --> ...
+
+> Wichtig!!! Auf dem Master- und dem Development-Branch darf nicht direkt gearbeitet werden.
+
+![schritt04](https://picload.org/image/rllpigwi/schritt04.jpg)
