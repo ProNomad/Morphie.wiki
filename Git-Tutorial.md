@@ -21,3 +21,5 @@ Dies soll zur Einführung dienen und soll eine gute Zusammenarbeit untereinander
 **Schritt 3** - Wenn ihr alles richtig gemacht habt müsstet ihr folgende Übersicht haben:
 
 ![schritt03](https://picload.org/image/rllpcwpr/schritt03.jpg)
+Wie sehen auf dem Bild links unsere Projektübersicht, in der Mitte die letzten Commits und rechts eine Art Datei-Browser der die Dateien des ausgewählten Commits anzeigt. Oben im Interface haben wir eine Hierarchie (Zeitstrahl) aller Commits.
+
