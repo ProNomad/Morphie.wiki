@@ -31,9 +31,9 @@ Wie sehen auf dem Bild links unsere Projektübersicht, in der Mitte die letzten 
 
 **Hierarchie:** Master --> Development --> dein Branch --> ...
 
-> Wichtig!!! Auf dem Master- und dem Development-Branch darf nicht direkt gearbeitet werden.
-
 ![schritt04](https://picload.org/image/rllpigwi/schritt04.jpg)
+
+> Wichtig!!! Auf dem Master- und dem Development-Branch darf nicht direkt gearbeitet werden.
 
 ## Funktionsweise
 **Wenn man an dem Projekt arbeiten möchte muss folgendes getan werden:**
