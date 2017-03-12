@@ -14,7 +14,7 @@ Dies soll zur Einführung dienen und soll eine gute Zusammenarbeit untereinander
 
 ![schritt01](https://picload.org/image/rllpadwl/schritt01.jpg)
 
-**Schritt 2** - Wenn du erfolgreich deinen Account mit ProNomad verknüpft hast, dann müsstest du "Morphie" zu Auswahl haben. Bestätige deine Auswahl mit dem "Clone Morphie"-Button.
+**Schritt 2** - Wenn du erfolgreich deinen Account mit ProNomad verknüpft hast, dann müsstest du "Morphie" zu Auswahl haben. Bestätige deine Auswahl mit dem "Clone Morphie"-Button. Suche dir einen leeren Ordner zum Abspeichern aus!
 
 ![schritt02](https://picload.org/image/rllpaacr/schritt02.jpg)
 
@@ -34,3 +34,16 @@ Wie sehen auf dem Bild links unsere Projektübersicht, in der Mitte die letzten 
 > Wichtig!!! Auf dem Master- und dem Development-Branch darf nicht direkt gearbeitet werden.
 
 ![schritt04](https://picload.org/image/rllpigwi/schritt04.jpg)
+
+## Funktionsweise
+**Wenn man an dem Projekt arbeiten möchte muss folgendes getan werden:**
+
+* Erstelle einen eigenen Branch (Arbeitskopie von "Development") und nenne sie zu Erkenntlichkeit "Session_{USERNAME}"
+
+![schritt05](https://picload.org/image/rllpillw/schritt05.jpg)
+
+* Arbeite...
+* Merge nach deiner Arbeit den Development-Branch in deinen Branch um sicher zu gehen, dass deine Änderungen mit der aktuellen Projektversion funktionieren
+* Teste ausgiebig
+* Lade deinen Fortschritt in den Development-Branch (Merge)
+* Synchronisiere dein Repository per "Sync-Button"
